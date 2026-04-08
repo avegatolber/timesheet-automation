@@ -1,0 +1,13 @@
+{
+  "name": "timesheet-automation",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "log-timesheet": "node log-timesheet.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "playwright": "^1.54.2"
+  }
+}
